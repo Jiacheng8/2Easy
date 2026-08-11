@@ -1,0 +1,33 @@
+# -----------------------------------------------------------------------
+# Dataset
+# -----------------------------------------------------------------------
+dataset_name: imagewoof
+train_dir: /data/hulk/jiacheng/Common/dataset/imagewoof/train
+val_dir:   /data/hulk/jiacheng/Common/dataset/imagewoof/test
+
+# -----------------------------------------------------------------------
+# Model
+# -----------------------------------------------------------------------
+model: DenseNet121
+
+# -----------------------------------------------------------------------
+# Training  (RandomResizedCrop)
+# -----------------------------------------------------------------------
+aug_mode: rrc
+epochs: 50
+batch_size: 128
+workers: 8
+
+optimizer: sgd
+lr: 0.1
+weight_decay: 1e-4
+momentum: 0.9
+
+eta_min: 0.0
+val_freq: 10
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+output_dir: /data/hulk/jiacheng/Information_vanishing_solution/pretrained_models/imagewoof/densenet121_e50_rrc
+resume: false

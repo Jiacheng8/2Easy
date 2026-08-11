@@ -1,0 +1,226 @@
+BN r_feature Image-Gradient Similarity Analysis
+===============================================
+
+Model: ResNet18
+Weights: torchvision
+Dataset stats: imagenet1k
+Input size: 224
+Number of samples: 100
+Batch size: 8
+Sample source: real_images
+Similarity threshold: 0.6000
+
+BN layers:
+  [000] bn1 (mean_r_feature=13.654076)
+  [001] layer1.0.bn1 (mean_r_feature=3.032668)
+  [002] layer1.0.bn2 (mean_r_feature=0.625312)
+  [003] layer1.1.bn1 (mean_r_feature=1.729980)
+  [004] layer1.1.bn2 (mean_r_feature=0.291282)
+  [005] layer2.0.bn1 (mean_r_feature=2.886108)
+  [006] layer2.0.bn2 (mean_r_feature=0.701042)
+  [007] layer2.0.downsample.1 (mean_r_feature=0.761102)
+  [008] layer2.1.bn1 (mean_r_feature=1.354249)
+  [009] layer2.1.bn2 (mean_r_feature=0.366032)
+  [010] layer3.0.bn1 (mean_r_feature=2.317045)
+  [011] layer3.0.bn2 (mean_r_feature=1.513839)
+  [012] layer3.0.downsample.1 (mean_r_feature=0.403775)
+  [013] layer3.1.bn1 (mean_r_feature=1.949439)
+  [014] layer3.1.bn2 (mean_r_feature=0.427488)
+  [015] layer4.0.bn1 (mean_r_feature=2.272812)
+  [016] layer4.0.bn2 (mean_r_feature=0.867806)
+  [017] layer4.0.downsample.1 (mean_r_feature=0.795426)
+  [018] layer4.1.bn1 (mean_r_feature=2.724814)
+  [019] layer4.1.bn2 (mean_r_feature=0.921955)
+
+Clusters at cosine similarity >= 0.6000:
+  Cluster 03 (1 layers)
+    - layer1.1.bn1
+  Cluster 01 (1 layers)
+    - bn1
+  Cluster 02 (1 layers)
+    - layer1.0.bn1
+  Cluster 06 (1 layers)
+    - layer1.0.bn2
+  Cluster 04 (1 layers)
+    - layer1.1.bn2
+  Cluster 05 (1 layers)
+    - layer2.0.downsample.1
+  Cluster 17 (1 layers)
+    - layer4.1.bn2
+  Cluster 07 (1 layers)
+    - layer2.0.bn1
+  Cluster 08 (1 layers)
+    - layer2.0.bn2
+  Cluster 09 (2 layers)
+    - layer2.1.bn1
+    - layer2.1.bn2
+  Cluster 10 (2 layers)
+    - layer3.0.bn1
+    - layer3.0.downsample.1
+  Cluster 12 (1 layers)
+    - layer3.1.bn2
+  Cluster 11 (2 layers)
+    - layer3.0.bn2
+    - layer3.1.bn1
+  Cluster 16 (1 layers)
+    - layer4.0.downsample.1
+  Cluster 15 (1 layers)
+    - layer4.1.bn1
+  Cluster 13 (1 layers)
+    - layer4.0.bn1
+  Cluster 14 (1 layers)
+    - layer4.0.bn2
+
+Natural clusters from hierarchical linkage-distance gap:
+  [001] merge_distance=0.315493, gap_to_next=0.008752
+  [002] merge_distance=0.324245, gap_to_next=0.059900
+  [003] merge_distance=0.384144, gap_to_next=0.039381
+  [004] merge_distance=0.423525, gap_to_next=0.014532
+  [005] merge_distance=0.438057, gap_to_next=0.011111
+  [006] merge_distance=0.449168, gap_to_next=0.040192
+  [007] merge_distance=0.489359, gap_to_next=0.024058
+  [008] merge_distance=0.513417, gap_to_next=0.027798
+  [009] merge_distance=0.541215, gap_to_next=0.060282
+  [010] merge_distance=0.601497, gap_to_next=0.036177
+  [011] merge_distance=0.637675, gap_to_next=0.081967
+  [012] merge_distance=0.719641, gap_to_next=0.015499
+  [013] merge_distance=0.735140, gap_to_next=0.021507
+  [014] merge_distance=0.756647, gap_to_next=0.028033
+  [015] merge_distance=0.784681, gap_to_next=0.023899
+  [016] merge_distance=0.808579, gap_to_next=0.059692
+  [017] merge_distance=0.868272, gap_to_next=0.054659
+  [018] merge_distance=0.922930, gap_to_next=0.042686
+  [019] merge_distance=0.965616
+
+Natural hierarchical clustering: chosen k = 9, cut_threshold = 0.678658
+  Natural cluster 01 (3 layers)
+    - layer1.1.bn1
+    - bn1
+    - layer1.0.bn1
+  Natural cluster 03 (1 layers)
+    - layer1.0.bn2
+  Natural cluster 02 (2 layers)
+    - layer1.1.bn2
+    - layer2.0.downsample.1
+  Natural cluster 09 (1 layers)
+    - layer4.1.bn2
+  Natural cluster 04 (2 layers)
+    - layer2.0.bn1
+    - layer2.0.bn2
+  Natural cluster 05 (4 layers)
+    - layer2.1.bn1
+    - layer2.1.bn2
+    - layer3.0.bn1
+    - layer3.0.downsample.1
+  Natural cluster 06 (3 layers)
+    - layer3.1.bn2
+    - layer3.0.bn2
+    - layer3.1.bn1
+  Natural cluster 08 (1 layers)
+    - layer4.0.downsample.1
+  Natural cluster 07 (3 layers)
+    - layer4.1.bn1
+    - layer4.0.bn1
+    - layer4.0.bn2
+
+Sample sources:
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00427/class00427_id00004.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00591/class00591_id00016.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00666/class00666_id00090.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00931/class00931_id00000.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00404/class00404_id00030.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00346/class00346_id00097.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00373/class00373_id00013.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00913/class00913_id00027.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00372/class00372_id00030.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00219/class00219_id00054.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00667/class00667_id00090.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00922/class00922_id00084.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00716/class00716_id00078.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00571/class00571_id00040.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00904/class00904_id00024.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00402/class00402_id00024.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00721/class00721_id00046.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00803/class00803_id00055.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00094/class00094_id00046.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00700/class00700_id00016.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00063/class00063_id00011.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00441/class00441_id00041.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00076/class00076_id00035.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00671/class00671_id00026.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00636/class00636_id00010.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00163/class00163_id00044.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00827/class00827_id00002.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00271/class00271_id00048.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00178/class00178_id00068.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00500/class00500_id00018.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00187/class00187_id00038.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00629/class00629_id00013.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00598/class00598_id00066.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00935/class00935_id00007.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00466/class00466_id00024.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00834/class00834_id00018.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00784/class00784_id00021.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00042/class00042_id00053.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00793/class00793_id00040.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00438/class00438_id00092.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00011/class00011_id00028.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00056/class00056_id00015.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00704/class00704_id00013.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00833/class00833_id00011.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00608/class00608_id00069.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00250/class00250_id00005.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00799/class00799_id00051.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00457/class00457_id00078.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00294/class00294_id00092.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00525/class00525_id00000.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00831/class00831_id00009.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00835/class00835_id00010.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00795/class00795_id00005.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00758/class00758_id00003.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00490/class00490_id00009.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00601/class00601_id00008.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00954/class00954_id00045.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00294/class00294_id00035.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00124/class00124_id00035.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00504/class00504_id00069.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00647/class00647_id00012.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00462/class00462_id00024.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00744/class00744_id00007.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00578/class00578_id00033.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00555/class00555_id00013.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00996/class00996_id00048.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00388/class00388_id00031.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00058/class00058_id00008.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00551/class00551_id00006.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00320/class00320_id00027.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00330/class00330_id00019.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00999/class00999_id00040.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00712/class00712_id00049.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00717/class00717_id00010.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00526/class00526_id00031.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00205/class00205_id00005.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00235/class00235_id00026.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00421/class00421_id00071.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00558/class00558_id00049.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00766/class00766_id00046.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00477/class00477_id00097.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00692/class00692_id00023.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00614/class00614_id00000.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00716/class00716_id00003.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00016/class00016_id00035.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00734/class00734_id00003.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00226/class00226_id00030.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00215/class00215_id00034.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00049/class00049_id00096.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00116/class00116_id00032.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00838/class00838_id00031.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00517/class00517_id00007.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00020/class00020_id00029.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00811/class00811_id00049.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00876/class00876_id00026.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00275/class00275_id00034.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00859/class00859_id00001.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4/00213/class00213_id00006.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/medium/00190/class00190_id00036.jpg
+  - /data/hulk/jiacheng/Common/patches/imagenet1k/cr4_ipc100/00541/class00541_id00029.jpg

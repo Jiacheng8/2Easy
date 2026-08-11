@@ -1,0 +1,33 @@
+# -----------------------------------------------------------------------
+# Dataset
+# -----------------------------------------------------------------------
+dataset_name: imagewoof
+train_dir: /data/hulk/jiacheng/Common/dataset/imagewoof/train
+val_dir:   /data/hulk/jiacheng/Common/dataset/imagewoof/test
+
+# -----------------------------------------------------------------------
+# Model
+# -----------------------------------------------------------------------
+model: ResNet18
+
+# -----------------------------------------------------------------------
+# Training  (RandomResizedCrop min_scale=0.2)
+# -----------------------------------------------------------------------
+aug_mode: randomcrop
+epochs: 100
+batch_size: 256
+workers: 8
+
+optimizer: sgd
+lr: 0.1
+weight_decay: 1e-4
+momentum: 0.9
+
+eta_min: 0.0
+val_freq: 10
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+output_dir: /data/hulk/jiacheng/Information_vanishing_solution/pretrained_models/imagewoof/resnet18_e100_rc
+resume: false

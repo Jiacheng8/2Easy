@@ -1,0 +1,369 @@
+{
+  "model": "ResNet18",
+  "weights_path": "torchvision",
+  "dataset_name": "imagenet1k",
+  "input_size": 224,
+  "num_samples": 100,
+  "batch_size": 8,
+  "sample_mode": "real_images",
+  "similarity_threshold": 0.6,
+  "natural_hierarchical_k": 9,
+  "natural_cut_threshold": 0.6786578526189935,
+  "merge_distances": [
+    0.31549283984650733,
+    0.3242447247116471,
+    0.38414433080857424,
+    0.4235249021614037,
+    0.43805653016168256,
+    0.4491678611389711,
+    0.48935938067950835,
+    0.5134172393335132,
+    0.5412147741730227,
+    0.601497127405239,
+    0.6376745872637892,
+    0.7196411179741977,
+    0.7351404715866247,
+    0.7566473302527348,
+    0.7846806972684492,
+    0.8085794889400965,
+    0.8682717594572701,
+    0.9229302774725711,
+    0.9656160515105355
+  ],
+  "merge_distance_gaps": [
+    0.00875188486513978,
+    0.05989960609692713,
+    0.03938057135282946,
+    0.014531628000278851,
+    0.011111330977288558,
+    0.040191519540537235,
+    0.024057858654004893,
+    0.02779753483950942,
+    0.06028235323221631,
+    0.036177459858550254,
+    0.08196653071040849,
+    0.015499353612426936,
+    0.02150685866611013,
+    0.02803336701571446,
+    0.023898791671647213,
+    0.05969227051717363,
+    0.05465851801530097,
+    0.042685774037964475
+  ],
+  "bn_layers": [
+    {
+      "index": 0,
+      "name": "bn1",
+      "mean_r_feature": 13.654075927734375,
+      "natural_cluster": 1,
+      "signature_length": 15052800
+    },
+    {
+      "index": 1,
+      "name": "layer1.0.bn1",
+      "mean_r_feature": 3.0326684951782226,
+      "natural_cluster": 1,
+      "signature_length": 15052800
+    },
+    {
+      "index": 2,
+      "name": "layer1.0.bn2",
+      "mean_r_feature": 0.6253122949600219,
+      "natural_cluster": 3,
+      "signature_length": 15052800
+    },
+    {
+      "index": 3,
+      "name": "layer1.1.bn1",
+      "mean_r_feature": 1.7299797534942627,
+      "natural_cluster": 1,
+      "signature_length": 15052800
+    },
+    {
+      "index": 4,
+      "name": "layer1.1.bn2",
+      "mean_r_feature": 0.2912824213504791,
+      "natural_cluster": 2,
+      "signature_length": 15052800
+    },
+    {
+      "index": 5,
+      "name": "layer2.0.bn1",
+      "mean_r_feature": 2.8861083507537844,
+      "natural_cluster": 4,
+      "signature_length": 15052800
+    },
+    {
+      "index": 6,
+      "name": "layer2.0.bn2",
+      "mean_r_feature": 0.7010419535636901,
+      "natural_cluster": 4,
+      "signature_length": 15052800
+    },
+    {
+      "index": 7,
+      "name": "layer2.0.downsample.1",
+      "mean_r_feature": 0.7611017608642578,
+      "natural_cluster": 2,
+      "signature_length": 15052800
+    },
+    {
+      "index": 8,
+      "name": "layer2.1.bn1",
+      "mean_r_feature": 1.3542489051818847,
+      "natural_cluster": 5,
+      "signature_length": 15052800
+    },
+    {
+      "index": 9,
+      "name": "layer2.1.bn2",
+      "mean_r_feature": 0.3660321545600891,
+      "natural_cluster": 5,
+      "signature_length": 15052800
+    },
+    {
+      "index": 10,
+      "name": "layer3.0.bn1",
+      "mean_r_feature": 2.3170446586608886,
+      "natural_cluster": 5,
+      "signature_length": 15052800
+    },
+    {
+      "index": 11,
+      "name": "layer3.0.bn2",
+      "mean_r_feature": 1.5138390254974365,
+      "natural_cluster": 6,
+      "signature_length": 15052800
+    },
+    {
+      "index": 12,
+      "name": "layer3.0.downsample.1",
+      "mean_r_feature": 0.4037745201587677,
+      "natural_cluster": 5,
+      "signature_length": 15052800
+    },
+    {
+      "index": 13,
+      "name": "layer3.1.bn1",
+      "mean_r_feature": 1.9494386959075927,
+      "natural_cluster": 6,
+      "signature_length": 15052800
+    },
+    {
+      "index": 14,
+      "name": "layer3.1.bn2",
+      "mean_r_feature": 0.4274884796142578,
+      "natural_cluster": 6,
+      "signature_length": 15052800
+    },
+    {
+      "index": 15,
+      "name": "layer4.0.bn1",
+      "mean_r_feature": 2.2728124618530274,
+      "natural_cluster": 7,
+      "signature_length": 15052800
+    },
+    {
+      "index": 16,
+      "name": "layer4.0.bn2",
+      "mean_r_feature": 0.8678055238723755,
+      "natural_cluster": 7,
+      "signature_length": 15052800
+    },
+    {
+      "index": 17,
+      "name": "layer4.0.downsample.1",
+      "mean_r_feature": 0.7954261827468873,
+      "natural_cluster": 8,
+      "signature_length": 15052800
+    },
+    {
+      "index": 18,
+      "name": "layer4.1.bn1",
+      "mean_r_feature": 2.7248140811920165,
+      "natural_cluster": 7,
+      "signature_length": 15052800
+    },
+    {
+      "index": 19,
+      "name": "layer4.1.bn2",
+      "mean_r_feature": 0.9219552040100097,
+      "natural_cluster": 9,
+      "signature_length": 15052800
+    }
+  ],
+  "cluster_summary": [
+    {
+      "cluster_id": 3,
+      "layers": [
+        "layer1.1.bn1"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "layers": [
+        "bn1"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "layers": [
+        "layer1.0.bn1"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "layers": [
+        "layer1.0.bn2"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "layers": [
+        "layer1.1.bn2"
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "layers": [
+        "layer2.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "layers": [
+        "layer4.1.bn2"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "layers": [
+        "layer2.0.bn1"
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "layers": [
+        "layer2.0.bn2"
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "layers": [
+        "layer2.1.bn1",
+        "layer2.1.bn2"
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "layers": [
+        "layer3.0.bn1",
+        "layer3.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "layers": [
+        "layer3.1.bn2"
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "layers": [
+        "layer3.0.bn2",
+        "layer3.1.bn1"
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "layers": [
+        "layer4.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "layers": [
+        "layer4.1.bn1"
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "layers": [
+        "layer4.0.bn1"
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "layers": [
+        "layer4.0.bn2"
+      ]
+    }
+  ],
+  "natural_cluster_summary": [
+    {
+      "cluster_id": 1,
+      "layers": [
+        "layer1.1.bn1",
+        "bn1",
+        "layer1.0.bn1"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "layers": [
+        "layer1.0.bn2"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "layers": [
+        "layer1.1.bn2",
+        "layer2.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "layers": [
+        "layer4.1.bn2"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "layers": [
+        "layer2.0.bn1",
+        "layer2.0.bn2"
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "layers": [
+        "layer2.1.bn1",
+        "layer2.1.bn2",
+        "layer3.0.bn1",
+        "layer3.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "layers": [
+        "layer3.1.bn2",
+        "layer3.0.bn2",
+        "layer3.1.bn1"
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "layers": [
+        "layer4.0.downsample.1"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "layers": [
+        "layer4.1.bn1",
+        "layer4.0.bn1",
+        "layer4.0.bn2"
+      ]
+    }
+  ]
+}

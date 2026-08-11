@@ -1,0 +1,33 @@
+# -----------------------------------------------------------------------
+# Dataset
+# -----------------------------------------------------------------------
+dataset_name: imagenet-nette
+train_dir: /data/hulk/jiacheng/Common/dataset/imagenet-nette/train
+val_dir:   /data/hulk/jiacheng/Common/dataset/imagenet-nette/test
+
+# -----------------------------------------------------------------------
+# Model
+# -----------------------------------------------------------------------
+model: ResNet18
+
+# -----------------------------------------------------------------------
+# Training  (Resize(256) + RandomCrop(224), no RRC)
+# -----------------------------------------------------------------------
+aug_mode: randomcrop
+epochs: 400
+batch_size: 128
+workers: 8
+
+optimizer: sgd
+lr: 0.1
+weight_decay: 1e-4
+momentum: 0.9
+
+eta_min: 0.0
+val_freq: 10
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+output_dir: /data/hulk/jiacheng/Information_vanishing_solution/pretrained_models/imagenet-nette/resnet18_e400_rc
+resume: false

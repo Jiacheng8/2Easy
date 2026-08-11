@@ -1,0 +1,34 @@
+# -----------------------------------------------------------------------
+# Dataset
+# -----------------------------------------------------------------------
+dataset_name: imagenet-nette
+train_dir: /data/hulk/jiacheng/Common/dataset/imagenet-nette/train
+val_dir:   /data/hulk/jiacheng/Common/dataset/imagenet-nette/test
+
+# -----------------------------------------------------------------------
+# Model
+# -----------------------------------------------------------------------
+model: ShuffleNetV2
+net_size: 1
+
+# -----------------------------------------------------------------------
+# Training  (Resize(256) + RandomCrop(224), no RRC)
+# -----------------------------------------------------------------------
+aug_mode: randomcrop
+epochs: 300
+batch_size: 128
+workers: 8
+
+optimizer: sgd
+lr: 0.05
+weight_decay: 5e-4
+momentum: 0.9
+
+eta_min: 0.0
+val_freq: 10
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+output_dir: /data/hulk/jiacheng/Information_vanishing_solution/pretrained_models/imagenet-nette/shufflenetv2_e300_new-param_rc
+resume: false

@@ -1,0 +1,33 @@
+# -----------------------------------------------------------------------
+# Dataset
+# -----------------------------------------------------------------------
+dataset_name: cifar100
+train_dir: /data/hulk/jiacheng/Common/dataset/cifar100/train
+val_dir:   /data/hulk/jiacheng/Common/dataset/cifar100/val
+
+# -----------------------------------------------------------------------
+# Model
+# -----------------------------------------------------------------------
+model: ResNet18
+
+# -----------------------------------------------------------------------
+# Training  (RandomCrop + padding=4 instead of RandomResizedCrop)
+# -----------------------------------------------------------------------
+aug_mode: randomcrop
+epochs: 50
+batch_size: 128
+workers: 4
+
+optimizer: sgd
+lr: 0.1
+weight_decay: 1e-4
+momentum: 0.9
+
+eta_min: 0.0
+val_freq: 10
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+output_dir: /data/hulk/jiacheng/Information_vanishing_solution/pretrained_models/cifar100/resnet18_e50_rc
+resume: false
